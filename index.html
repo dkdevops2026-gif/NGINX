@@ -5,17 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://trustedscripts.com; style-src 'self' 'unsafe-inline'; font-src 'self' https://gstatic.com;">
 
     <!-- SEO & Performance Optimization -->
     <title>Advanced Enterprise Boilerplate</title>
     <meta name="description" content="A highly optimized, accessible, and production-ready HTML5 boilerplate for modern web applications.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://example.com">
-    
+
     <!-- Resource Hints for Performance -->
     <link rel="preconnect" href="https://googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
+
     <link rel="preload" href="styles.css" as="style">
     <link rel="preload" href="main.js" as="script">
 
@@ -24,14 +24,14 @@
     <meta property="og:url" content="https://example.com">
     <meta property="og:title" content="Advanced Enterprise Boilerplate">
     <meta property="og:description" content="A highly optimized, accessible, and production-ready HTML5 boilerplate.">
-    <meta property="og:image" content="https://example.comassets/og-image.jpg">
+    <meta property="og:image" content="https://example.com/assets/og-image.jpg">
 
     <!-- Twitter Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://example.com">
     <meta name="twitter:title" content="Advanced Enterprise Boilerplate">
     <meta name="twitter:description" content="A highly optimized, accessible, and production-ready HTML5 boilerplate.">
-    <meta name="twitter:image" content="https://example.comassets/og-image.jpg">
+    <meta name="twitter:image" content="https://example.com/assets/og-image.jpg">
 
     <!-- Favicons & Web App Manifest -->
     <link rel="icon" href="/favicon.ico" sizes="any">
@@ -39,20 +39,30 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
 
-    <!-- Stylesheets -->
+    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="styles.css">
-    
-    <!-- Critical CSS (Render-blocking minimization) -->
-    <style>
-        /* Core layout definitions to prevent Layout Shifts (CLS) */
-        :root { --primary-color: #0066cc; --text-color: #333; }
-        body { margin: 0; font-family: system-ui, -apple-system, sans-serif; color: var(--text-color); }
-        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
-        .skip-link { position: absolute; top: -40px; left: 0; background: var(--primary-color); color: white; padding: 8px; z-index: 100; }
-        .skip-link:focus { top: 0; }
-    </style>
-</head>
-<body>
 
-    <!-- Accessibility Skip Link -->
-    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <!-- Critical CSS -->
+    <style>
+        :root {
+            --primary-color: #0066cc;
+            --text-color: #333;
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            color: var(--text-color);
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
